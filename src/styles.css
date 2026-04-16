@@ -1,0 +1,16 @@
+@layer base {
+  body {
+    /* 字体栈 - 优先使用系统字体 */
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    /* 基础字号和行高 */
+    font-size: 14px; 
+    line-height: 1.5;
+    /* 字重 */
+    font-weight: 400;
+    
+    /* 文字抗锯齿 - 让字体更清晰 */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+}
